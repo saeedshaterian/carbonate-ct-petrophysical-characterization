@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carbonate-ct"
+version = "0.1.0"
+description = "Quantitative CT and carbonate petrophysical research utilities"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    {name = "Saeed Shaterian Bidgoli"}
+]
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+visualization = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
