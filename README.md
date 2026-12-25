@@ -1,5 +1,7 @@
 # Carbonate CT and Petrophysical Characterization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641433.svg)](https://doi.org/10.5281/zenodo.25641433)
+
 **Research software | Version 0.1.0**
 
 Numerical methods for quantitative CT image
@@ -174,3 +176,8 @@ The original experimental archive and unpublished manuscript are not distributed
 ## License
 
 This software is licensed under the [MIT License](LICENSE).
+
+## Archival DOI
+
+- Version 0.1.0: https://doi.org/10.5281/zenodo.25641434
+- All versions: https://doi.org/10.5281/zenodo.25641433
