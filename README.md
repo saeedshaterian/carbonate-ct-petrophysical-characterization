@@ -189,4 +189,11 @@ Version 0.2.0 extends the package with report layout detection, lossless panel e
 
 See [methodology and limitations](docs/report_image_preprocessing.md).
 
-The previously registered archival DOI metadata refers to the earlier archive. A new archival DOI for version 0.2.0 has not yet been assigned.
+### Archived software releases
+
+| Version | DOI |
+|---|---|
+| v0.2.0 | [10.5281/zenodo.25663907](https://doi.org/10.5281/zenodo.25663907) |
+| v0.1.0 | [10.5281/zenodo.25641434](https://doi.org/10.5281/zenodo.25641434) |
+
+Use the version-specific DOI corresponding to the software version used in your research.

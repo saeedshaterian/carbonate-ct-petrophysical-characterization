@@ -40,7 +40,7 @@ Public tests use synthetic images only.
 No experimental images or private measurement tables
 are included in the repository.
 
-Version 0.2.0 does not yet have a separately assigned archival DOI.
+Version 0.2.0 is archived in Zenodo: [10.5281/zenodo.25663907](https://doi.org/10.5281/zenodo.25663907).
 
 ## Synthetic demonstration
 
