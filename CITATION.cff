@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Shaterian Bidgoli"
     given-names: "Saeed"
-version: "0.1.0"
+version: 0.2.0
 keywords:
   - computed tomography
   - carbonate rocks
@@ -13,4 +13,3 @@ keywords:
   - spatial heterogeneity
   - porous media
 license: MIT
-doi: 10.5281/zenodo.25641434

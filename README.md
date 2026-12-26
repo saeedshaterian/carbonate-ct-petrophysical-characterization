@@ -181,3 +181,12 @@ This software is licensed under the [MIT License](LICENSE).
 
 - Version 0.1.0: https://doi.org/10.5281/zenodo.25641434
 - All versions: https://doi.org/10.5281/zenodo.25641433
+
+
+## Report-image CT preprocessing
+
+Version 0.2.0 extends the package with report layout detection, lossless panel extraction, specimen geometry, nested ROI construction, and annotation-candidate screening.
+
+See [methodology and limitations](docs/report_image_preprocessing.md).
+
+The previously registered archival DOI metadata refers to the earlier archive. A new archival DOI for version 0.2.0 has not yet been assigned.
